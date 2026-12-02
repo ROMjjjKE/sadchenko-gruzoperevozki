@@ -114,3 +114,5 @@ h2{font-size:clamp(22px,3vw,34px)}
 .phead p{margin:14px 0 0;max-width:62ch}
 .crumbs{font-size:13px;color:#8fa0b2;margin-bottom:14px}
 .crumbs a{color:#cfdae4;text-decoration:none}
+
+img{height:auto}
